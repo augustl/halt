@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit"
+  short_description: "Lead Git messages with the effect of the change"
+  default_prompt: "Use $commit to review the staged changes and draft a commit message."
